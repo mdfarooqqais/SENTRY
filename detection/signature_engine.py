@@ -29,7 +29,8 @@ SIGNATURES = [
         "destination_port": 21,
         "attack_type": "FTP Activity",
         "severity": "LOW",
-        "description": "Traffic detected on the FTP service port"
+        "description": "Traffic detected+"
+        " on the FTP service port"
     },
     {
         "name": "VNC Traffic",
